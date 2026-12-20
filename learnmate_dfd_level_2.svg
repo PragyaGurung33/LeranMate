@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" role="img" aria-labelledby="title description">
+  <title id="title">LearnMate DFD - Level 2</title>
+  <desc id="description">A minimalist black-background data flow diagram, styled like the provided GlowCare example, with Student, Tutor, and Administrator entities, five numbered LearnMate processes, and five connected data stores.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#ffffff"/>
+    </marker>
+    <marker id="student-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#55c8ff"/>
+    </marker>
+    <marker id="tutor-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#6fe0a2"/>
+    </marker>
+    <marker id="admin-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M1,1 L9,5 L1,9 Z" fill="#ffc66d"/>
+    </marker>
+  </defs>
+  <style>
+    .background { fill: #000000; }
+    .entity, .process, .store { fill: #ffffff; stroke: #111111; stroke-width: 2; }
+    .entity-label { font: 18px Arial, sans-serif; fill: #111111; text-anchor: middle; }
+    .process-number { font: 16px Arial, sans-serif; fill: #111111; }
+    .process-label { font: 17px Arial, sans-serif; fill: #111111; text-anchor: middle; }
+    .store-number { font: 16px Arial, sans-serif; fill: #111111; }
+    .store-label { font: 16px Arial, sans-serif; fill: #111111; text-anchor: middle; }
+    .process-function { font: 12px Arial, sans-serif; fill: #444444; text-anchor: middle; }
+    .divider { stroke: #111111; stroke-width: 2; }
+    .flow { fill: none; stroke: #ffffff; stroke-width: 2; marker-end: url(#arrow); }
+    .flow-label { font: 13px Arial, sans-serif; fill: #ffffff; text-anchor: middle; }
+    .external-flow { fill: none; stroke-width: 2.4; }
+    .student-flow { stroke: #55c8ff; marker-end: url(#student-arrow); }
+    .tutor-flow { stroke: #6fe0a2; marker-end: url(#tutor-arrow); }
+    .admin-flow { stroke: #ffc66d; marker-end: url(#admin-arrow); }
+    .external-label { font: 700 12px Arial, sans-serif; text-anchor: middle; }
+    .student-label { fill: #55c8ff; }
+    .tutor-label { fill: #6fe0a2; }
+    .admin-label { fill: #ffc66d; }
+    .legend-label { font: 700 12px Arial, sans-serif; text-anchor: start; }
+  </style>
+
+  <rect class="background" width="1400" height="850"/>
+
+  <rect class="entity" x="35" y="95" width="175" height="100"/>
+  <text class="entity-label" x="122.5" y="151">Student</text>
+
+  <rect class="entity" x="35" y="375" width="175" height="100"/>
+  <text class="entity-label" x="122.5" y="431">Tutor</text>
+
+  <rect class="entity" x="35" y="655" width="175" height="100"/>
+  <text class="entity-label" x="122.5" y="711">Administrator</text>
+
+  <path class="external-flow student-flow" d="M210 120 C275 100 345 68 410 68"/>
+  <text class="external-label student-label" x="305" y="91">Registration / login</text>
+  <path class="external-flow student-flow" d="M410 112 C345 145 275 175 210 165"/>
+  <text class="external-label student-label" x="305" y="158">Account status</text>
+
+  <path class="external-flow student-flow" d="M210 160 C275 180 345 215 410 220"/>
+  <text class="external-label student-label" x="305" y="196">Search / subject</text>
+  <path class="external-flow student-flow" d="M410 268 C345 250 275 215 210 185"/>
+  <text class="external-label student-label" x="305" y="265">Tutor results</text>
+
+  <path class="external-flow student-flow" d="M210 185 C275 235 345 355 410 397"/>
+  <text class="external-label student-label" x="305" y="325">Session request</text>
+  <path class="external-flow student-flow" d="M410 440 C345 395 275 275 210 190"/>
+  <text class="external-label student-label" x="305" y="421">Session status</text>
+
+  <path class="external-flow student-flow" d="M210 190 C275 280 345 475 410 558"/>
+  <text class="external-label student-label" x="305" y="500">Rating / review / report</text>
+  <path class="external-flow student-flow" d="M410 605 C345 525 275 315 210 180"/>
+  <text class="external-label student-label" x="305" y="610">Rating confirmation</text>
+
+  <path class="external-flow tutor-flow" d="M210 410 C275 370 345 300 410 280"/>
+  <text class="external-label tutor-label" x="305" y="345">Tutor profile / subjects</text>
+  <path class="external-flow tutor-flow" d="M410 300 C345 340 275 420 210 440"/>
+  <text class="external-label tutor-label" x="305" y="380">Approval status</text>
+
+  <path class="external-flow tutor-flow" d="M210 400 H410"/>
+  <text class="external-label tutor-label" x="310" y="391">Accept / reject / Meet link</text>
+  <path class="external-flow tutor-flow" d="M410 450 H210"/>
+  <text class="external-label tutor-label" x="310" y="469">Session requests</text>
+
+  <path class="external-flow admin-flow" d="M210 700 H410"/>
+  <text class="external-label admin-label" x="310" y="691">Approvals / report actions</text>
+  <path class="external-flow admin-flow" d="M410 742 H210"/>
+  <text class="external-label admin-label" x="310" y="761">Applications / reports</text>
+
+  <g transform="translate(80 0)">
+  <g>
+    <rect class="process" x="330" y="25" width="340" height="125" rx="22"/>
+    <line class="divider" x1="390" y1="25" x2="390" y2="62"/>
+    <line class="divider" x1="330" y1="62" x2="670" y2="62"/>
+    <text class="process-number" x="350" y="50">1.0</text>
+    <text class="process-label" x="500" y="105">User Management</text>
+    <text class="process-function" x="500" y="130">Register | Login | Profiles</text>
+  </g>
+
+  <g>
+    <rect class="process" x="330" y="190" width="340" height="125" rx="22"/>
+    <line class="divider" x1="390" y1="190" x2="390" y2="227"/>
+    <line class="divider" x1="330" y1="227" x2="670" y2="227"/>
+    <text class="process-number" x="350" y="215">2.0</text>
+    <text class="process-label" x="500" y="270">Tutor Management</text>
+    <text class="process-function" x="500" y="295">Tutor profiles | Search | Subjects</text>
+  </g>
+
+  <g>
+    <rect class="process" x="330" y="355" width="340" height="125" rx="22"/>
+    <line class="divider" x1="390" y1="355" x2="390" y2="392"/>
+    <line class="divider" x1="330" y1="392" x2="670" y2="392"/>
+    <text class="process-number" x="350" y="380">3.0</text>
+    <text class="process-label" x="500" y="435">
+      <tspan x="500">Session Management</tspan>
+    </text>
+    <text class="process-function" x="500" y="460">Requests | Scheduling | Meet links</text>
+  </g>
+
+  <g>
+    <rect class="process" x="330" y="520" width="340" height="125" rx="22"/>
+    <line class="divider" x1="390" y1="520" x2="390" y2="557"/>
+    <line class="divider" x1="330" y1="557" x2="670" y2="557"/>
+    <text class="process-number" x="350" y="545">4.0</text>
+    <text class="process-label" x="500" y="592">
+      <tspan x="500">Ratings &amp; Reports Management</tspan>
+    </text>
+    <text class="process-function" x="500" y="617">Ratings | Reviews | Issue reports</text>
+  </g>
+
+  <g>
+    <rect class="process" x="330" y="685" width="340" height="125" rx="22"/>
+    <line class="divider" x1="390" y1="685" x2="390" y2="722"/>
+    <line class="divider" x1="330" y1="722" x2="670" y2="722"/>
+    <text class="process-number" x="350" y="710">5.0</text>
+    <text class="process-label" x="500" y="765">Admin Management</text>
+    <text class="process-function" x="500" y="790">Approvals | Subjects | Report review</text>
+  </g>
+
+  <g>
+    <rect class="store" x="850" y="25" width="400" height="125" rx="4"/>
+    <line class="divider" x1="910" y1="25" x2="910" y2="62"/>
+    <line class="divider" x1="850" y1="62" x2="1250" y2="62"/>
+    <text class="store-number" x="870" y="50">D1</text>
+    <text class="store-label" x="1050" y="105">User Accounts</text>
+  </g>
+
+  <g>
+    <rect class="store" x="850" y="190" width="400" height="125" rx="4"/>
+    <line class="divider" x1="910" y1="190" x2="910" y2="227"/>
+    <line class="divider" x1="850" y1="227" x2="1250" y2="227"/>
+    <text class="store-number" x="870" y="215">D2</text>
+    <text class="store-label" x="1050" y="265">
+      <tspan x="1050">Student &amp; Tutor Profiles</tspan>
+      <tspan x="1050" dy="21">&amp; Subjects</tspan>
+    </text>
+  </g>
+
+  <g>
+    <rect class="store" x="850" y="355" width="400" height="125" rx="4"/>
+    <line class="divider" x1="910" y1="355" x2="910" y2="392"/>
+    <line class="divider" x1="850" y1="392" x2="1250" y2="392"/>
+    <text class="store-number" x="870" y="380">D3</text>
+    <text class="store-label" x="1050" y="430">
+      <tspan x="1050">Session Bookings</tspan>
+      <tspan x="1050" dy="21">&amp; Occurrences</tspan>
+    </text>
+  </g>
+
+  <g>
+    <rect class="store" x="850" y="520" width="400" height="125" rx="4"/>
+    <line class="divider" x1="910" y1="520" x2="910" y2="557"/>
+    <line class="divider" x1="850" y1="557" x2="1250" y2="557"/>
+    <text class="store-number" x="870" y="545">D4</text>
+    <text class="store-label" x="1050" y="600">Session Ratings</text>
+  </g>
+
+  <g>
+    <rect class="store" x="850" y="685" width="400" height="125" rx="4"/>
+    <line class="divider" x1="910" y1="685" x2="910" y2="722"/>
+    <line class="divider" x1="850" y1="722" x2="1250" y2="722"/>
+    <text class="store-number" x="870" y="710">D5</text>
+    <text class="store-label" x="1050" y="765">Issue Reports</text>
+  </g>
+
+  <path class="flow" d="M670 76 H850"/>
+  <text class="flow-label" x="760" y="68">Create / verify</text>
+  <path class="flow" d="M850 103 H670"/>
+  <text class="flow-label" x="760" y="124">Account data</text>
+
+  <path class="flow" d="M670 241 H850"/>
+  <text class="flow-label" x="760" y="233">Save profile</text>
+  <path class="flow" d="M850 268 H670"/>
+  <text class="flow-label" x="760" y="289">Profile data</text>
+
+  <path class="flow" d="M670 406 H850"/>
+  <text class="flow-label" x="760" y="398">Save booking</text>
+  <path class="flow" d="M850 433 H670"/>
+  <text class="flow-label" x="760" y="454">Booking status</text>
+
+  <path class="flow" d="M670 548 H850"/>
+  <text class="flow-label" x="760" y="540">Save rating</text>
+  <path class="flow" d="M850 575 H670"/>
+  <text class="flow-label" x="760" y="596">Rating data</text>
+
+  <path class="flow" d="M670 713 H850"/>
+  <text class="flow-label" x="760" y="705">Save / update</text>
+  <path class="flow" d="M850 740 H670"/>
+  <text class="flow-label" x="760" y="761">Report data</text>
+  </g>
+
+  <line x1="55" y1="830" x2="95" y2="830" stroke="#55c8ff" stroke-width="3" marker-end="url(#student-arrow)"/>
+  <text class="legend-label student-label" x="155" y="834">Student flows</text>
+  <line x1="300" y1="830" x2="340" y2="830" stroke="#6fe0a2" stroke-width="3" marker-end="url(#tutor-arrow)"/>
+  <text class="legend-label tutor-label" x="400" y="834">Tutor flows</text>
+  <line x1="545" y1="830" x2="585" y2="830" stroke="#ffc66d" stroke-width="3" marker-end="url(#admin-arrow)"/>
+  <text class="legend-label admin-label" x="650" y="834">Administrator flows</text>
+  <line x1="865" y1="830" x2="905" y2="830" stroke="#ffffff" stroke-width="2" marker-end="url(#arrow)"/>
+  <text class="legend-label" x="970" y="834" fill="#ffffff">Data-store flows</text>
+</svg>
